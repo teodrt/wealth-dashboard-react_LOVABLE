@@ -1,10 +1,10 @@
 {
-  "commit": "ec421d6743e566e3f2a5e796672613160c17c437",
-  "shortCommit": "ec421d6",
-  "branch": "restore-baseline",
-  "tag": "16_ago",
-  "timestamp": "2025-08-16T14:33:29.635Z",
+  "commit": "2546bc80c612f831fde4bc1c00ce2d4006e92523",
+  "shortCommit": "2546bc8",
+  "branch": "HEAD",
+  "tag": "pre_hero_20250816-1656",
+  "timestamp": "2025-09-13T11:22:25.275Z",
   "version": "2.52",
-  "buildTime": "2025-08-16T14:33:29.635Z",
+  "buildTime": "2025-09-13T11:22:25.275Z",
   "environment": "development"
 }

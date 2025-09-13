@@ -9,6 +9,7 @@ import WallStreetTicker from './components/market/WallStreetTicker';
 import NewsHub from './components/insights/NewsHub';
 import FiltersBar from './components/FiltersBar';
 import Uploader from './components/Uploader';
+import ManualDataInput from './components/ManualDataInput';
 import Header from './components/Header';
 import CategoriesCard from './components/CategoriesCard';
 
@@ -523,6 +524,11 @@ export default function App(){
               console.error('Upload error:', errorMsg);
             }}
           />
+        </div>
+
+        {/* Manual Data Input Section */}
+        <div className="manual-input-section">
+          <ManualDataInput />
         </div>
 
         {/* Categories Section */}

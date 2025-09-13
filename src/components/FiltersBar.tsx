@@ -64,7 +64,7 @@ const FiltersBar = React.memo(function FiltersBar({
 			<h3>
 				<Filter size={16} /> Filters
 			</h3>
-			<div style={{ marginBottom: '16px', fontSize: '14px', color: 'rgba(255,255,255,0.7)' }}>
+			<div className="filter-hierarchy">
 				Category → Subcategory
 			</div>
 			<div className="grid grid-cols-12 gap-3 items-end">
